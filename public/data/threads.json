@@ -1,38 +1,38 @@
 [
   {
+    "text": "🔬Setelah menjalankan beberapa eksperimen Machine Learning, mulai sadar masalah yang cukup merepotkan.\n\n👉Bukan soal model gagal training, tapi bagaimana mengingat konfigurasi dan hasil dari setiap eksperimen yang sudah dijalankan. 🧵\n\n✅Hari ini coba EfficientNetB0 dengan learning rate tertentu. Besok coba ResNet50 dengan batch size berbeda.\n\n🏗️Ketika eksperimen mulai banyak, harus membuka notebook, membaca log, dan mencari file hasil training satu per satu hanya untuk membandingkan hasilnya.",
+    "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/943534167_17959659243337454_6098703295155545843_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTA4MDg3ODg2NjA4Mjk0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTY3Mi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=CoaJdPqmMeMQ7kNvwEuiFJ_&_nc_oc=Adp0mZ5yJSevs51x9jjv38F4eQxE_mullUS7I77CFk3so00C5-rLExjEnATzzLPpr7A&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=xtdeTdmNaxAyVpS1lBxTIQ&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV9bKzUAkdNyPOFGnbHahOTKmxlKHANrKK6uVXUZbujsg&oe=6B19E7E6",
+    "url": "https://www.threads.net/@agung.ribowo/post/DgjA6CoiayB",
+    "timestamp": "2026-12-05T15:23:54.797Z"
+  },
+  {
     "text": "🧪Dalam penelitian Machine Learning, saya mulai menyadari bahwa menjalankan training model saja tidak cukup.\n\nPada penelitian klasifikasi penyakit daun kacang tanah, saya membandingkan empat arsitektur CNN:\n✅VGG16\n✅ResNet50\n✅InceptionV3\n✅EfficientNetB0\n\nEksperimen menggunakan 5-Fold Cross-Validation agar perbandingan model dilakukan dengan protokol evaluasi yang konsisten.",
-    "image": "https://external-iad3-1.xx.fbcdn.net/emg1/v/t13/13352922476983477907?url=https%3A%2F%2Fdagshub.com%2Fimg%2Fopen_graph%2Fdagshub-logo.jpg&utld=dagshub.com&_nc_sid=1d65fc&_nc_ht=external-iad3-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=OLsd38jpT8ITU-wPOKSV6g&_nc_zt=3&_nc_enc=U8cXQZkK9mFaWvCG1N6WRam_-qWj5_m2SQp2jLrRhYJ1j0U8oiqWdH4PkV8FZXZHCz33mP5vAgosHPPc&oh=06_Q3_FAVR5OmPK5ySHfdUm3hgTl0kY20aWkqq2CvGe3Rpg6_Tj&oe=6B14A1F5",
+    "image": "https://external-sjc3-1.xx.fbcdn.net/emg1/v/t13/13352922476983477907?url=https%3A%2F%2Fdagshub.com%2Fimg%2Fopen_graph%2Fdagshub-logo.jpg&utld=dagshub.com&_nc_sid=1d65fc&_nc_ht=external-sjc3-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=wXmk1bwxD5g_YSt52k3paw&_nc_zt=3&_nc_enc=U0DMgaeaOrfczk4icmKMSDTfUeFMBoirR9kbB1S7nYr8qI_NEAIi_Dcx2OhUt7JR_9OqeDjxXZ_WKSa2&oh=06_Q3_GARp5tATO6GGbpKvyYat5iIiIFbzMuq7Hi6iiR8va73pM&oe=6B15F375",
     "url": "https://www.threads.net/@agung.ribowo/post/DgdyvkBjqu6",
-    "timestamp": "2026-12-04T14:33:00.621Z"
+    "timestamp": "2026-12-04T15:23:54.797Z"
   },
   {
     "text": "🧪Beberapa hari ini sedang membantu diskusi penelitian S2 terkait NLP dan Machine Learning.\n\nAda dua program yang digunakan:\n- BERTopic untuk pemodelan topik dan pemetaan Voice of Customer.\n- Cascade IndoBERT untuk deteksi aspek dan klasifikasi sentimen.\n\n👉Awalnya, diskusi cukup banyak membahas parameter model.",
-    "image": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/936632615_17959171581337454_2478505742919859627_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mjg4NjQ3MjQ2NTc3NTI5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTY3Mi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=6njBfEmVGi8Q7kNvwFfyDO7&_nc_oc=AdohLg1AzCEQT9a16fEu-zuKFmA4ae1Nc6oM55N0rX4OnXNqr4Xc79V007QTC_IbwxA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=KX5R6nFrSq5IT6l323JSfg&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVdp_7oaiUsjkHn3KcJZkN-Qjl-8vL5hcedsPLsfmv75w&oe=6B189146",
+    "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/936632615_17959171581337454_2478505742919859627_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mjg4NjQ3MjQ2NTc3NTI5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTY3Mi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=6njBfEmVGi8Q7kNvwEZzT8X&_nc_oc=AdptpiCzZNhsyRV3ewELm_43Eg_keQbfHF69EhVffa80KcDbIbn4CsW9uKKmRMU44vY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=dgeTBJoUwIr9O0cU82-vyg&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWSFU6wU9y6QtqWTcRrPSfTN1lE8AWq0sblcOKU82CfXw&oe=6B1A1B06",
     "url": "https://www.threads.net/@agung.ribowo/post/DgbN9Oajfq-",
-    "timestamp": "2026-12-03T14:33:00.621Z"
+    "timestamp": "2026-12-03T15:23:54.797Z"
   },
   {
     "text": "🔬 Kenapa dua annotator bisa berbeda pendapat saat membaca data yang sama?\n\nDalam penelitian NLP, anotasi manual sering melibatkan lebih dari satu orang.\n\n🎯Tujuannya bukan sekadar membagi pekerjaan, tetapi memastikan label yang diberikan memiliki tingkat konsistensi yang dapat diperiksa.\nNamun, bagaimana kalau dua orang membaca teks yang sama, tetapi memberikan label berbeda?",
-    "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/933911668_17958760023337454_3305779029558291109_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQzNjk0NDkyNzM3ODAyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTY3Mi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=dRNc7ePTcjAQ7kNvwE0hZ96&_nc_oc=AdrBmWytk2Wur4zdmqjibUF-DhxhFu5P5Lyzu56vl8tFgJmlTsu8ku2Pcessazm4IPY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=2oQGqMBLnFAXG37btdatpw&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWFUrPC1v6spR0KjXGcbAl0jO-ayar1nLUK_TqfCTuJMw&oe=6B18AFD3",
+    "image": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/933911668_17958760023337454_3305779029558291109_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQzNjk0NDkyNzM3ODAyNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTY3Mi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=r4c5xXnXkfUQ7kNvwGHvdbb&_nc_oc=Adqilzxvn3d-3SphvDeG488RSAyh_K9_lUdY7eKLR78s629cj4VkLq4eV6bc15ObvwA&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=7U_3uVa48c0ExtY8yAUIyw&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUuyD6qkD6qIEqHvx095Z3nD1_WeLtpCtj5Q_pbYsF7hw&oe=6B1A0153",
     "url": "https://www.threads.net/@agung.ribowo/post/DgWEX0siUpp",
-    "timestamp": "2026-12-02T14:33:00.621Z"
+    "timestamp": "2026-12-02T15:23:54.797Z"
   },
   {
-    "text": "🔬 Kenapa anotasi manual tetap dibutuhkan dalam penelitian AI?\n\nKetika mengerjakan penelitian Machine Learning, ada satu tahap yang sering terlihat sederhana, tetapi sebenarnya cukup penting: anotasi data.\n\n👉Pertanyaannya, kalau kita sudah punya model AI, kenapa masih perlu manusia untuk memberikan label pada data?\nDalam supervised learning, model belajar dari data yang sudah memiliki label.\n\nMisalnya, kita ingin membuat model analisis sentimen.",
-    "image": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/931417488_17958757863337454_7353805328798572576_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDExMTUwNjIwMDMyNzAxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTMxMi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=98fMqKmcFnoQ7kNvwFNEw14&_nc_oc=Adrxge_HlpvP8sNkYOq5z3iAzCuDWgGr1MuC-bYQdQhprX9-XMaUlYnYUSfLFPCgyHc&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=QLJtFJZXZoQbt2R6imRAQA&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQX50-JJ43R_TMVEDxJehVT_KQFl_VB2D12htnrRq0ZjjQ&oe=6B18B6B6",
-    "url": "https://www.threads.net/@agung.ribowo/post/DgRXAJsCfNq",
-    "timestamp": "2026-12-01T14:33:00.621Z"
+    "text": "🧩Kadang ada metrik yang terlihat bagus, tapi tidak ingat konfigurasi apa yang menghasilkan angka tersebut.\n\n💥Kalau dokumentasinya tidak rapi, membandingkan eksperimen bisa jadi pekerjaan tersendiri. Bahkan berisiko salah membaca hasil atau mengulang eksperimen yang sebenarnya sudah pernah dilakukan.\n\nSekarang mulai merapikan workflow eksperimen, dari pencatatan konfigurasi sampai evaluasi model.",
+    "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/943534167_17959659243337454_6098703295155545843_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTA4MDg3ODg2NjA4Mjk0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTY3Mi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=CoaJdPqmMeMQ7kNvwEuiFJ_&_nc_oc=Adp0mZ5yJSevs51x9jjv38F4eQxE_mullUS7I77CFk3so00C5-rLExjEnATzzLPpr7A&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=N3GPyibwYuqFwSXhoX88Zw&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWX6H-QTefTwhSi1DyT-mM-4OwuP3wRspZ6K3_o7jXjFg&oe=6B19E7E6",
+    "url": "https://www.threads.net/@agung.ribowo/post/DgjA67HCQpk",
+    "timestamp": "2026-12-01T15:23:54.797Z"
   },
   {
-    "text": "Untuk mengelola eksperimen, saya menggunakan beberapa tools:\n👉Google Colab untuk menjalankan training.\n👉MLflow untuk experiment tracking.\n👉DagsHub untuk pengelolaan eksperimen.\n👉GitHub untuk version control.\n\nHasil penelitian ini kemudian dipublikasikan dalam prosiding konferensi IEEE. https://ieeexplore.ieee.org/document/11621881",
-    "image": "https://external-iad3-1.xx.fbcdn.net/emg1/v/t13/13352922476983477907?url=https%3A%2F%2Fdagshub.com%2Fimg%2Fopen_graph%2Fdagshub-logo.jpg&utld=dagshub.com&_nc_sid=1d65fc&_nc_ht=external-iad3-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=TxLUiVtjTrKjgMKVSjZTVQ&_nc_zt=3&_nc_enc=U41wkHT0aZrvJPY4u34chSzhOHx8dU-sYBb0fBO494-z2FqBV5enVoVBCoiIoIJH2b7Dboae92hXDH7B&oh=06_Q3_FATgPchxkbE_WaFURHe2VPLAWBWfnPbfMNtg-cXsOcJtE&oe=6B14A1F5",
-    "url": "https://www.threads.net/@agung.ribowo/post/DgdyxhWjh-M",
-    "timestamp": "2026-11-30T14:33:00.621Z"
-  },
-  {
-    "text": "🏗️Saya ingin membahas workflow tersebut secara bertahap, terutama bagaimana mengelola eksperimen Machine Learning agar lebih terstruktur dan reproducible.\n\nRepository dan dokumentasi eksperimennya:\nhttps://dagshub.com/agungribowo/Peanut-Disease-Detection/experiments",
-    "image": "https://external-iad3-1.xx.fbcdn.net/emg1/v/t13/13352922476983477907?url=https%3A%2F%2Fdagshub.com%2Fimg%2Fopen_graph%2Fdagshub-logo.jpg&utld=dagshub.com&_nc_sid=1d65fc&_nc_ht=external-iad3-1.xx.fbcdn.net&stp=fr&ccb=18-1&_nc_gid=E0TXakQ6iTHxER6IY7aEQw&_nc_zt=3&_nc_enc=U7Lx1eN3lnneYr5arrHsnQIhBzZxFDBSmIhEifmnoJWJLjWFxwiTYqlicz4JSafoqRhBRVQNIETDYjlr&oh=06_Q3_FARWDicpiV2CjqtOETkpJbEFzUmTI1yYfZt8X3ptu4bTA&oe=6B14A1F5",
-    "url": "https://www.threads.net/@agung.ribowo/post/DgdyygGjjAM",
-    "timestamp": "2026-11-29T14:33:00.621Z"
+    "text": "🎯Makin ke sini, melihat bahwa tantangan Machine Learning bukan hanya soal model dan akurasi, tapi juga bagaimana seluruh prosesnya dikelola dengan baik.\n\nBagian ini menarik untuk terus saya eksplorasi, terutama dari sisi MLOps. 🔬",
+    "image": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/943534167_17959659243337454_6098703295155545843_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTA4MDg3ODg2NjA4Mjk0NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTY3Mi5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=CoaJdPqmMeMQ7kNvwEuiFJ_&_nc_oc=Adp0mZ5yJSevs51x9jjv38F4eQxE_mullUS7I77CFk3so00C5-rLExjEnATzzLPpr7A&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=gz36zDEwKj47hvxscgJWmw&_nc_ss=7f30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWIQorTCUi9HUC0-ReL0SFg6tI6RYIAPDHDZqkvkv31BA&oe=6B19E7E6",
+    "url": "https://www.threads.net/@agung.ribowo/post/DgjA71lCUTG",
+    "timestamp": "2026-11-30T15:23:54.797Z"
   }
 ]
